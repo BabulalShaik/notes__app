@@ -7,7 +7,7 @@ import { NotesCard } from "../../Components/NotesCard";
 
 export const Home = () => {
 
-    const { title, text, notes, archive, notesDispatch } = useCard();
+    const { title, text, notes, notesDispatch } = useCard();
 
     const onTitleChange = (e) => {
         notesDispatch({
